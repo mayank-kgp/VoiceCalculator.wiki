@@ -8,7 +8,7 @@ This page has everything to help you get started in Voice Calculator app develop
 
 2. [Building up the Code](https://github.com/mayank-kgp/VoiceCalculator/wiki/Building-up-Code)
 
-3. [Commit Style Guide]
+3. [Commit Style Guide](https://github.com/mayank-kgp/VoiceCalculator/wiki/Commit-Style-Guide)
 
 4. [Issue tracker guidelines]
 
