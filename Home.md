@@ -1,0 +1,15 @@
+Welcome to the VoiceCalculator wiki!
+
+This page has everything to help you get started in Voice Calculator app development.
+
+#Contribution Guidelines
+
+1. [Android Studio Setup]
+
+2. [Building up the Code]
+
+3. [Commit Style Guide]
+
+4. [Issue tracker guidelines]
+
+5. [Pull request guidelines]
