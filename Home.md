@@ -6,7 +6,7 @@ This page has everything to help you get started in Voice Calculator app develop
 
 1. [Android Studio Setup](https://github.com/mayank-kgp/VoiceCalculator/wiki/Android-Studio-Setup)
 
-2. [Guidlines for contributors](https://github.com/mayank-kgp/VoiceCalculator/wiki/Guidelines)
+2. [Guidlines for contributors](https://github.com/mayank-kgp/VoiceCalculator/wiki/Guidelines-for-contributors)
 
 3. [Commit Style Guide](https://github.com/mayank-kgp/VoiceCalculator/wiki/Commit-Style-Guide)
 
