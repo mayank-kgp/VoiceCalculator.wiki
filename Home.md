@@ -10,6 +10,4 @@ This page has everything to help you get started in Voice Calculator app develop
 
 3. [Commit Style Guide](https://github.com/mayank-kgp/VoiceCalculator/wiki/Commit-Style-Guide)
 
-4. [Issue tracker guidelines]
-
-5. [Pull request guidelines]
+4. [Issue tracker and Pull Request guidelines](https://github.com/mayank-kgp/VoiceCalculator/wiki/Guidelines)
