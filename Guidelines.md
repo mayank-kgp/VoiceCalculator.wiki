@@ -2,14 +2,6 @@
 
 This guide details how to use issues and pull requests to improve Voice Calculator Android Application.
 
-## Building Voice Calculator Android Application.
-
-There are two steps, you have to follow, when you are building the voice calculator android application.
-
-1. Setting up the [Android Studio](https://github.com/mayank-kgp/VoiceCalculator/wiki/Android-Studio-Setup)
-
-2. [Building up Code](https://github.com/mayank-kgp/VoiceCalculator/wiki/Building-up-Code) on Android Studio.
-
 ## Configure remotes
 
 When a repository is cloned, it has a default remote called `origin` that points to your fork on GitHub, not the original repository it was forked from. To keep track of the original repository, you should add another remote named `upstream`:
